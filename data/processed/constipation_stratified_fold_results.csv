@@ -1,0 +1,31 @@
+stratum,fold,model,roc_auc,n_features
+Constipated,1,Random Forest,0.7439024390243902,2
+Constipated,1,XGBoost,0.7784552845528455,2
+Constipated,1,CatBoost,0.8211382113821138,2
+Constipated,2,Random Forest,0.5523809523809524,5
+Constipated,2,XGBoost,0.6976190476190477,5
+Constipated,2,CatBoost,0.680952380952381,5
+Constipated,3,Random Forest,0.46190476190476193,3
+Constipated,3,XGBoost,0.6190476190476191,3
+Constipated,3,CatBoost,0.619047619047619,3
+Constipated,4,Random Forest,0.7285714285714286,3
+Constipated,4,XGBoost,0.738095238095238,3
+Constipated,4,CatBoost,0.7714285714285714,3
+Constipated,5,Random Forest,0.6902439024390243,2
+Constipated,5,XGBoost,0.7682926829268293,2
+Constipated,5,CatBoost,0.7439024390243902,2
+Non-constipated,1,Random Forest,0.7130102040816326,7
+Non-constipated,1,XGBoost,0.693877551020408,7
+Non-constipated,1,CatBoost,0.7087585034013605,7
+Non-constipated,2,Random Forest,0.7402210884353742,8
+Non-constipated,2,XGBoost,0.7000425170068026,8
+Non-constipated,2,CatBoost,0.7648809523809524,8
+Non-constipated,3,Random Forest,0.7091836734693878,10
+Non-constipated,3,XGBoost,0.7172619047619048,10
+Non-constipated,3,CatBoost,0.7134353741496599,10
+Non-constipated,4,Random Forest,0.6876337184424476,9
+Non-constipated,4,XGBoost,0.7000427899015832,9
+Non-constipated,4,CatBoost,0.7115960633290543,9
+Non-constipated,5,Random Forest,0.6670945656824989,12
+Non-constipated,5,XGBoost,0.6692340607616603,12
+Non-constipated,5,CatBoost,0.7008985879332478,12
